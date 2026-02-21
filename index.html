@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurum | Premium eCommerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-wrap">
+      <a href="#" class="logo">AURUM</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#">Home</a>
+        <a href="#">Category</a>
+        <a href="#">Blogs</a>
+        <a href="#">Products</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact Us</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Search">⌕</button>
+        <button class="icon-btn" aria-label="Cart">🛒</button>
+        <button class="icon-btn" aria-label="Account">👤</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#">Home</a>
+      <a href="#">Category</a>
+      <a href="#">Blogs</a>
+      <a href="#">Products</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>Shop Premium Essentials, Crafted for Modern Living</h1>
+        <p>Discover timeless products with refined design and unmatched quality.</p>
+        <a href="#" class="btn-primary">Shop Now</a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-header">
+        <h2>Featured Products</h2>
+      </div>
+      <div class="carousel-wrap">
+        <button class="carousel-btn" id="prevFeatured" aria-label="Previous">❮</button>
+        <div class="carousel" id="featuredCarousel"></div>
+        <button class="carousel-btn" id="nextFeatured" aria-label="Next">❯</button>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-header tabs-header">
+        <h2>Latest Products</h2>
+        <div class="tabs">
+          <button class="tab active" data-tab="arrivals">New Arrivals</button>
+          <button class="tab" data-tab="best">Best Selling</button>
+        </div>
+      </div>
+      <div class="products-grid active" id="arrivalsGrid"></div>
+      <div class="products-grid" id="bestGrid"></div>
+    </section>
+
+    <section class="section brands-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Familiar Brands</h2>
+        </div>
+        <div class="brands-track" id="brandsTrack"></div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-header">
+        <h2>Our Services</h2>
+      </div>
+      <article class="service-card">
+        <div class="service-image"></div>
+        <div class="service-content">
+          <h3>Painting &amp; Repainting Service</h3>
+          <p>Refresh your space with professional painting services tailored to your style. Our experts deliver clean finishes, precise detail, and premium color consultation.</p>
+          <a class="btn-primary" href="#">Book Service</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div>
+        <h3 class="footer-logo">AURUM</h3>
+        <p>Premium products curated for a bold, minimalist lifestyle.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">◉</a>
+          <a href="#" aria-label="Twitter">◎</a>
+          <a href="#" aria-label="Facebook">◍</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Category</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <ul>
+          <li>+1 (800) 555-1208</li>
+          <li>support@aurum.com</li>
+          <li>220 Mercer St, New York, NY</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Aurum. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
